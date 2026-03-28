@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Sistema Academia</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f6f9;
+    }
+
+    header {
+        background: #1e3a8a;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 22px;
+    }
+
+    nav {
+        background: #111827;
+        padding: 10px;
+        display: flex;
+        gap: 15px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 8px 12px;
+        border-radius: 5px;
+    }
+
+    nav a:hover {
+        background: #374151;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        background: #2563eb;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #1d4ed8;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    table, th, td {
+        border: 1px solid #ddd;
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: left;
+    }
+
+    th {
+        background: #e5e7eb;
+    }
+
+    .status {
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+        font-size: 12px;
+    }
+
+    .ativo { background: green; }
+    .inativo { background: red; }
+
+</style>
+</head>
+<body>
+
+<header>
+    Sistema de Gestão de Academia
+</header>
+
+<nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Alunos</a>
+    <a href="#">Planos</a>
+    <a href="#">Financeiro</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Cadastrar Aluno</h2>
+        <input type="text" placeholder="Nome completo">
+        <input type="number" placeholder="Idade">
+        <input type="text" placeholder="Telefone">
+
+        <select>
+            <option>Plano Mensal</option>
+            <option>Plano Trimestral</option>
+            <option>Plano Anual</option>
+        </select>
+
+        <button>Cadastrar</button>
+    </div>
+
+    <div class="card">
+        <h2>Lista de Alunos</h2>
+
+        <table>
+            <tr>
+                <th>Nome</th>
+                <th>Plano</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>João Silva</td>
+                <td>Mensal</td>
+                <td><span class="status ativo">Ativo</span></td>
+            </tr>
+
+            <tr>
+                <td>Maria Souza</td>
+                <td>Anual</td>
+                <td><span class="status ativo">Ativo</span></td>
+            </tr>
+
+            <tr>
+                <td>Carlos Lima</td>
+                <td>Trimestral</td>
+                <td><span class="status inativo">Inativo</span></td>
+            </tr>
+
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Planos da Academia</h2>
+
+        <table>
+            <tr>
+                <th>Plano</th>
+                <th>Preço</th>
+            </tr>
+
+            <tr>
+                <td>Mensal</td>
+                <td>R$ 100</td>
+            </tr>
+
+            <tr>
+                <td>Trimestral</td>
+                <td>R$ 270</td>
+            </tr>
+
+            <tr>
+                <td>Anual</td>
+                <td>R$ 900</td>
+            </tr>
+
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
+
